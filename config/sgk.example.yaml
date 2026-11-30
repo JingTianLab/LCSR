@@ -1,0 +1,12 @@
+# Optional arguments for --spatial-options. These are the frozen SGK defaults.
+seed: 2024
+min_gene_cells: 1
+hvg_n: 3000
+pca_n: 300
+scales: '21,51,101'
+expr_temperature: 0.10
+scale_temperature: 0.05
+profile_power: 1.0
+gene_block: 64
+neighbor_chunk: 256
+hash_input: false

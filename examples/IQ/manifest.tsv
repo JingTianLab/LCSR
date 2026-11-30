@@ -1,0 +1,6 @@
+role	relative_path	bytes	sha256	operation	redistribution_status
+IQ_GWAS	examples/IQ/data/IQ.tsv.gz	11884046	d7a7541524b2d8f76adccb5a61d0341ebcdce5f43200de504d575f16865a2c75	gwas_select	PENDING_REVIEW
+MOSTA_H5AD	examples/IQ/data/E16.5_E1S1.MOSTA.h5ad	4762806527	ee9cfb119836332d9bfe802fc0d0a83b62f4e3adc9267ad2a66eaff95f1c81fe	copy	PENDING_REVIEW
+IQ_archived_E1_statistics	examples/IQ/data/archived_E1_lcsr.tsv	2441	15ccad89e88dc9100b2937240e0958b15d1011844dc2c08f57c1df16febc20a8	copy	PENDING_REVIEW
+IQ_SGK_kernel	examples/IQ/data/E16.5_E1S1.MOSTA.sgk.h5	2744332915	beb5babd8c2b63d7a9660f4544e89937570905b8544c17b6202e030da4fd99bc	copy	PENDING_REVIEW
+IQ_GSS_kernel	examples/IQ/data/E16.5_E1S1.MOSTA.gss.h5	1075814141	dc8039098d27ecc67ca8e3ca4e23b0087e5ff8a17123c8a175de77266e36cac4	copy	PENDING_REVIEW

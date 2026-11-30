@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the version used in your analysis."
+title: "Locus-to-cell Conservation-constrained Spatial Routing (LCSR)"
+authors:
+  - name: "LCSR contributors"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/baiger1/LCSR"

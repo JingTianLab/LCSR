@@ -1,0 +1,23 @@
+name: lcsr
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - pip
+  - r-base>=4.3
+  - r-data.table
+  - r-r.utils
+  - plink
+  - numpy
+  - pandas
+  - scipy
+  - h5py
+  - matplotlib
+  - pyyaml
+  - plotly
+  - anndata
+  - scanpy
+  - scikit-misc
+  - scikit-learn
+  - tqdm
+  - pip:
+      - -e .

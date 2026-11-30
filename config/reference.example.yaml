@@ -1,0 +1,11 @@
+# Paths are resolved relative to this file. Point each entry to your matching input.
+genome_build: GRCh38
+ancestry: EUR
+# Replace this sample count with the actual size of your LD panel.
+n_ref: 633
+bim: reference/EUR.bim
+blocks: reference/blocks.tsv
+ld_dir: reference/ld_matrices
+# Gene symbols must match spatial profiles after any homolog conversion.
+gene_tss: reference/gene_tss.tsv.gz
+abc: reference/ABC_CORE.tsv.gz

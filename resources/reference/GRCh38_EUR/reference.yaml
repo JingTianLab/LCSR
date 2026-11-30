@@ -1,0 +1,8 @@
+genome_build: GRCh38
+ancestry: EUR
+n_ref: 633
+bim: data/ld/EUR.bim
+blocks: data/ld/blocks.tsv
+ld_dir: data/ld/matrices
+gene_tss: data/gene/gene_TSS_GRCh38.tsv.gz
+abc: data/regulatory/ABC_CORE.tsv.gz
