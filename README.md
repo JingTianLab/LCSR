@@ -34,7 +34,13 @@ Open `results/demo/results/report.html` and `results/demo/trace/sankey.html`. Th
 
 ## Run a new GWAS
 
-1. Normalize SNP IDs, assembly and alleles to the matching reference panel. Supply a tab-separated GWAS file with `SNP A1 A2 Z N` in that order, where `Z` is signed for `A1`.
+1. Match SNP IDs, genome assembly and allele coding to the reference panel. The GWAS TSV must have these five columns in this order.
+
+   ```text
+   SNP	A1	A2	Z	N
+   ```
+
+   The second column gives the effect allele. The Z-score is signed relative to that allele.
 2. Prepare the GRCh38 EUR LD reference. Collect the BIM, LD-block TSV, per-block signed LD and SNP order files, gene TSS table and calibrated `ABC_CORE` table. Copy `config/reference.example.yaml` to `reference.yaml`, fill in paths and set `n_ref` to the actual panel size. See [input formats and LD preparation](docs/data.md).
 3. Supply an H5AD with raw counts in the `count` layer, coordinates in `.obsm['spatial']` and tissue or cell labels in `.obs`. Add a homolog mapping when analyzing a nonhuman spatial dataset. A [real IQ example](examples/IQ/README.md) documents how to supply study-specific inputs locally.
 
