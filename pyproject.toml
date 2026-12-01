@@ -6,6 +6,15 @@ build-backend = "setuptools.build_meta"
 name = "lcsr-spatial"
 version = "1.0.0"
 description = "Locus-to-cell Conservation-constrained Spatial Routing"
+authors = [
+    {name = "Bo Yang"},
+    {name = "Sa Song"},
+    {name = "Wenrui He"},
+    {name = "Shuyu Esther Zhang"},
+    {name = "Meng Shi"},
+    {name = "Kun Tang"},
+    {name = "Jing Tian"},
+]
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "pandas>=1.5", "scipy>=1.10", "h5py>=3.8", "matplotlib>=3.6", "PyYAML>=6", "plotly>=5"]

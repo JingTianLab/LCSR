@@ -2,7 +2,42 @@ cff-version: 1.2.0
 message: "Please cite this software and record the version used in your analysis."
 title: "Locus-to-cell Conservation-constrained Spatial Routing (LCSR)"
 authors:
-  - name: "LCSR contributors"
+  - given-names: Bo
+    family-names: Yang
+    affiliation: >-
+      Center for Automated and Innovative Drug Discovery, College of Life
+      Sciences, Northwest University, Xi’an, China
+  - given-names: Sa
+    family-names: Song
+    affiliation: >-
+      Center for Automated and Innovative Drug Discovery, College of Life
+      Sciences, Northwest University, Xi’an, China
+  - given-names: Wenrui
+    family-names: He
+    affiliation: >-
+      Key Laboratory of Resource Biology and Biotechnology in Western China,
+      Ministry of Education, School of Medicine, Northwest University,
+      Xi’an, China
+  - given-names: Shuyu Esther
+    family-names: Zhang
+    affiliation: >-
+      Faculty of Science, School of Medical Science, the University of Sydney,
+      Sydney, Australia
+  - given-names: Meng
+    family-names: Shi
+    affiliation: >-
+      Center for Automated and Innovative Drug Discovery, College of Life
+      Sciences, Northwest University, Xi’an, China
+  - given-names: Kun
+    family-names: Tang
+    affiliation: Wenzhou Medical University, Wenzhou, China
+  - given-names: Jing
+    family-names: Tian
+    affiliation: >-
+      Center for Automated and Innovative Drug Discovery, College of Life
+      Sciences, Northwest University, Xi’an, China / Key Laboratory of Resource
+      Biology and Biotechnology in Western China, Ministry of Education,
+      School of Medicine, Northwest University, Xi’an, China
 type: software
 version: "1.0.0"
 license: MIT

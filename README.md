@@ -4,6 +4,10 @@
 
 LCSR traces genetic evidence from GWAS loci through fine-mapped signals, SNPs and genes to spatial transcriptomic observations. It reports evidence mass by tissue or cell type, uses an empirical matched LD-block null for annotation-level inference, and audits conservation across all routing stages.
 
+[![Four-panel LCSR workflow linking GWAS signals to spatial annotations](docs/figures/lcsr-workflow.png)](docs/figures/lcsr-workflow.png)
+
+*LCSR workflow overview. Panels a–d show LD-block fine-mapping, SNP-to-gene mapping, spatial routing with SGK or GSS, and matched LD-block inference.*
+
 ## Install
 
 Use Python 3.10 or later. Linux is recommended for complete analyses and LD rebuilding. Run the commands from a checkout of this repository.
@@ -80,6 +84,10 @@ Use a label present in `lcsr.tsv`. `target-flow` exports a Signal → Gene → A
 - `config/`, `examples/`, `resources/` and `tests/` contain config templates, example commands, source and checksum metadata and synthetic checks.
 - `docs/` contains [installation](docs/installation.md), [input and output formats](docs/data.md), [parameters](docs/parameters.md), [advanced usage](docs/advanced.md), [troubleshooting](docs/troubleshooting.md) and [validation](docs/VALIDATION.md).
 
-Use [CITATION.cff](CITATION.cff) when citing the software. Record LCSR version 1.0.0 and the revision used. External inputs are obtained separately from their providers under the providers' terms. See the [resource guide](resources/README.md) for provenance and checksum instructions.
+## Authors and citation
+
+The LCSR software authors are Bo Yang, Sa Song, Wenrui He, Shuyu Esther Zhang, Meng Shi, Kun Tang, and Jing Tian. See [CITATION.cff](CITATION.cff) for author affiliations and software citation metadata. Record LCSR version 1.0.0 and the revision used.
+
+External inputs are obtained separately from their providers under the providers' terms. See the [resource guide](resources/README.md) for provenance and checksum instructions.
 
 LCSR's original software is available under the [MIT License](LICENSE).
