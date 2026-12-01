@@ -27,7 +27,7 @@ Install `.[sgk]` to compute SGK profiles from H5AD or `.[gss]` for GSS. GSS requ
 ```bash
 lcsr demo --out results/demo
 lcsr target-flow --run results/demo/results --annotation 'Region A' \
-  --font-family 'DejaVu Sans' --out results/demo/target-region-a
+  --font-family 'Arial' --out results/demo/target-region-a
 ```
 
 Open `results/demo/results/report.html` and `results/demo/trace/sankey.html`. The fixture generates 60 synthetic blocks, two fixed signals and a small spatial section with precomputed weights. It exercises SNP-to-gene mapping, matched-null sampling, inference, conservation, plots and target-specific exports without real research data. Fine-mapping and expression-to-kernel training have their own dependencies and use separate inputs.
